@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved: Jean’s Daily Exercises</title>
+<meta http-equiv="refresh" content="0; url=https://boinkyai.github.io/jeans-daily-exercises/">
+<link rel="canonical" href="https://boinkyai.github.io/jeans-daily-exercises/">
+<script>
+  /* This site was renamed. Drop the old offline worker, then go to the new address (keeping any #/page). */
+  (function () {
+    var go = function () { location.replace("https://boinkyai.github.io/jeans-daily-exercises/" + (location.hash || "")); };
+    try {
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.filter(function (r) { return r.scope.indexOf("/strong-and-steady/") >= 0; }).map(function (r) { return r.unregister(); }));
+        }).then(go, go);
+        return;
+      }
+    } catch (e) { /* fall through */ }
+    go();
+  })();
+</script>
+<style>body{font:20px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;color:#1d2421;background:#fffdf7}a{color:#0f6b5c;font-weight:700}</style>
+</head><body><h1>Jean’s Daily Exercises has moved</h1><p>Your progress comes with you. Taking you to <a href="https://boinkyai.github.io/jeans-daily-exercises/">the new address</a>…</p></body></html>
